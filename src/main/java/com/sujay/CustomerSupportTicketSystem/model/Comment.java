@@ -30,6 +30,10 @@ public class Comment {
     @Column(name = "created_at", insertable = false, updatable = false)
     private Timestamp createdAt;
 
+    public Comment() {
+
+    }
+
     public Long getCommentId() {
         return commentId;
     }
